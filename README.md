@@ -10,8 +10,6 @@ Throughout this journey, I will share:
 - The bash/shell scripts I used or modified
 - Notes and other material related to the project
 
-May Allah help me succeed in this project.
-
 ## About the Project
 
 I am following the [Linux From Scratch](https://www.linuxfromscratch.org/) book, **version 13.1 (systemd)**.
