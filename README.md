@@ -17,3 +17,28 @@ May Allah help me succeed in this project.
 ## About the Project
 
 I am following the [Linux From Scratch](https://www.linuxfromscratch.org/) book, **version 13.1 (systemd)**.
+
+## Host System
+
+- **OS & Virtualization:** Debian 13 in VirtualBox
+- **Processor:** 4 cores
+- **RAM:** 8192 MB (8 GB)
+- **Storage:** 60 GB
+- **Video Memory:** 256 MB
+- **Network:** NAT
+
+## Required Software
+
+To check the required software on my system, I used the Bash script from Chapter 2 of the LFS book (`version-check.sh`). To run it, I first made the script executable with:
+
+```bash
+chmod +x version-check.sh
+```
+
+Then I ran it in the terminal using:
+
+```bash
+bash version-check.sh
+```
+The scan showed that some required software was not installed yet.
+![Initial software scan result](screenshots/initial_software_scan_result.png)
