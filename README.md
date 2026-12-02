@@ -25,7 +25,9 @@ I am following the [Linux From Scratch](https://www.linuxfromscratch.org/) book,
 
 ## Required Software
 
-The required software and development tools are listed in Chapter 2 of the LFS book. To check my host system if the software is installed, I used the `version-check.sh` script (included in this repository). I made it executable with:
+The required software and development tools are listed in Chapter 2 of the LFS book. To check whether the required software is installed on my host system, I used the `version-check.sh` script (included in this repository). `version-check.sh` is from the [Linux From Scratch](https://www.linuxfromscratch.org/) book (13.1-systemd), whose computer instructions are under the MIT License. Copyright © 1999-2026 Gerard Beekmans.
+
+I made it executable with:
 
 ```bash
 chmod +x version-check.sh
