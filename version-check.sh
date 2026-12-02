@@ -1,5 +1,7 @@
 #!/bin/bash
 # A script to list version numbers of critical development tools
+# Source: Linux From Scratch 13.1-systemd, Section 2.2
+# Copyright (c) 1999-2026 Gerard Beekmans, MIT License
 
 LC_ALL=C
 PATH=/usr/bin:/bin
