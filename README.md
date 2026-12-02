@@ -41,4 +41,7 @@ Then I ran it in the terminal using:
 bash version-check.sh
 ```
 The scan showed that some required software was not installed yet.
+
 ![Initial software scan result](screenshots/initial_software_scan_result.png)
+
+> **Note:** In the screenshot above, the version on the left side of `>=` is the version currently installed on the system, and the version on the right is the minimum required by LFS.
