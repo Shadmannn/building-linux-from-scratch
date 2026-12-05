@@ -10,7 +10,6 @@ Throughout this journey, I documented:
 
 *(Note: During this build, I also used online resources, documentation, and AI tools to troubleshoot errors, understand concepts, and help format this README.)*
 
----
 
 ## Directory Index
 
@@ -24,7 +23,6 @@ Each directory below corresponds to a major phase of the LFS 13.1-systemd book a
 
 *(Note: **Part I (Introduction)** covers book conventions, changelogs, and prerequisites, and **Part V (Appendices)** serves as a reference for dependencies, acronyms, and licenses.)*
 
----
 
 ## Download & Run My LFS Build
 
