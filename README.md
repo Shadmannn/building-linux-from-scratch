@@ -8,7 +8,7 @@ Throughout this journey, I will share:
 - The bash/shell scripts I used or modified
 - Notes and other material related to the project
 
----
+
 
 ## Directory Index
 
@@ -22,7 +22,7 @@ Each directory below corresponds to a major phase of the LFS 13.1-systemd book a
 
 *(Note: **Part I (Introduction)** covers book conventions, changelogs, and prerequisites, and **Part V (Appendices)** serves as a reference for dependencies, acronyms, and licenses.)*
 
----
+
 
 ## Download & Run My LFS Build
 
