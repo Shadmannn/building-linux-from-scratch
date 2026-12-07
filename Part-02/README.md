@@ -9,7 +9,7 @@
 
 ## Required Software
 
-The required software and development tools are listed in Chapter 2 of the LFS book. To check whether the required software is installed on my host system, I used the `version-check.sh` script (included in this repository). `version-check.sh` is from the [Linux From Scratch](https://www.linuxfromscratch.org/) book (13.1-systemd), whose computer instructions are under the MIT License. Copyright © 1999-2026 Gerard Beekmans.
+The required software and development tools are listed in section 2.2 of the LFS book. To check whether they were installed on my host system, I ran the [`version-check.sh`](version-check.sh) script included in this directory. `version-check.sh` is from the [Linux From Scratch](https://www.linuxfromscratch.org/) book (13.1-systemd), whose computer instructions are under the MIT License. Copyright © 1999-2026 Gerard Beekmans.
 
 I made it executable with:
 
